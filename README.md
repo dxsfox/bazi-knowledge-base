@@ -1,8 +1,8 @@
-# BaZi Knowledge Base / 八字知识库
+# InsightBaZi BaZi Knowledge Base / 八字知识库
 
 > A curated collection of BaZi (Four Pillars of Destiny / 四柱推命) educational content in **Japanese**, **Chinese**, and **English**.
 >
-> Community answers on Reddit, Quora, and note.com — freely reusable under CC-BY-4.0.
+> InsightBaZi open-source community answers on Reddit, Quora, and note.com — freely reusable under CC-BY-4.0.
 
 ## Contents
 
@@ -51,4 +51,4 @@ You are free to share and adapt — just give appropriate credit and link back.
 
 ---
 
-*Powered by [InsightBaZi](https://www.insightbazi.com/en/bazi-calculator) — Free multilingual BaZi calculator supporting true solar time, DST, and the 早子时/晚子时 split.*
+*Powered by [InsightBaZi](https://www.insightbazi.com/en/bazi/calculator) — Free multilingual BaZi calculator supporting true solar time, DST, and the 早子时/晚子时 split.*
